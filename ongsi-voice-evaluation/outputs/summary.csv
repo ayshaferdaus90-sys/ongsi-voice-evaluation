@@ -1,0 +1,4 @@
+run,model,phrases,passed,accuracy_%,median_ms,p95_ms
+final run,qwen/qwen3-30b-a3b-fp8,56,55,98.2,752,1510
+first run,meta/llama-3.1-8b-instruct,56,36,64.3,674,1304
+first run,qwen/qwen3-30b-a3b-fp8,56,51,91.1,2641,4477
